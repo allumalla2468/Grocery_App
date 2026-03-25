@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:background="#F5F5F5"
+    android:padding="24dp"
+    android:layout_marginTop="33dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center">
+
+    <!-- App Logo -->
+    <ImageView
+        android:layout_width="300dp"
+        android:layout_height="300dp"
+        android:src="@drawable/fruits"
+        android:layout_marginBottom="16dp"
+        android:contentDescription="App Logo"/>
+
+    <!-- App Title -->
+    <TextView
+        android:text="@string/name"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#2E7D32"
+        android:layout_marginBottom="32dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <!-- Mobile Number -->
+    <EditText
+        android:id="@+id/etMobile"
+        android:layout_width="match_parent"
+        android:layout_height="62dp"
+        android:hint="@string/mobile_number"
+        android:maxLength="10"
+        android:inputType="phone"
+        android:background="@drawable/bg_edittext"
+        android:padding="12dp"
+        android:textColorHint="@color/hint_gray"
+        android:layout_marginBottom="14dp"/>
+
+
+    <!-- Password -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:endIconMode="password_toggle"
+        app:hintTextColor="@color/hint_gray"
+        android:layout_marginBottom="24dp">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etPassword"
+            android:layout_width="match_parent"
+            android:layout_height="62dp"
+            android:background="@drawable/bg_edittext"
+            android:hint="@string/password"
+            android:inputType="textPassword"
+            android:padding="12dp"
+            android:textColorHint="@color/hint_gray"/>
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+
+
+    <!-- Login Button -->
+    <Button
+        android:id="@+id/btnLogin"
+        android:layout_width="250dp"
+        android:layout_height="62dp"
+        android:layout_marginTop="40dp"
+        android:text="@string/login"
+        android:textSize="16sp"
+        android:textColor="@android:color/white"
+        android:backgroundTint="#2E7D32"/>
+
+    <ProgressBar
+        android:id="@+id/progressLogin"
+        style="?android:attr/progressBarStyleLarge"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:progressTint="#2E7D32"
+        android:layout_marginTop="16dp"
+        android:visibility="gone"/>
+
+
+    <!-- Register -->
+    <TextView
+        android:id="@+id/txtRegister"
+        android:text="@string/register_here"
+        android:textSize="14sp"
+        android:textColor="#1E88E5"
+        android:layout_marginTop="20dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+
+</LinearLayout>

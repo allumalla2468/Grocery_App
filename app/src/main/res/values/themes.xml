@@ -1,0 +1,16 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.Grocery_App"
+        parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- Status bar background -->
+        <item name="android:statusBarColor">@android:color/white</item>
+
+        <!-- Dark text/icons (time, battery, signal) -->
+        <item name="android:windowLightStatusBar">true</item>
+
+    </style>
+
+    <style name="Theme.Grocery_App" parent="Base.Theme.Grocery_App"/>
+
+</resources>

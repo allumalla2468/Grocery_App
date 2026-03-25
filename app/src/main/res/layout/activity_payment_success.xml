@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#F5F5F5">
+
+    <!-- Success Animation -->
+    <com.airbnb.lottie.LottieAnimationView
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        app:lottie_rawRes="@raw/correct"
+        app:lottie_autoPlay="true"
+        app:lottie_loop="false"/>
+
+    <!-- Success Text -->
+    <TextView
+        android:text="@string/payment_successful"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#2E7D32"
+        android:layout_marginTop="16dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <TextView
+        android:text="@string/your_order_has_been_placed"
+        android:textSize="14sp"
+        android:textColor="#555"
+        android:layout_marginTop="6dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <!-- Buttons -->
+    <Button
+        android:id="@+id/btnViewOrders"
+        android:layout_width="290dp"
+        android:layout_height="50dp"
+        android:layout_gravity="center"
+        android:text="@string/view_orders"
+        android:textColor="@android:color/white"
+        android:backgroundTint="#2E7D32"
+        android:layout_marginTop="30dp"/>
+
+    <Button
+        android:id="@+id/btnContinue"
+        android:layout_width="290dp"
+        android:layout_height="50dp"
+        android:layout_gravity="center"
+        android:text="@string/continue_shopping"
+        android:backgroundTint="#DDDDDD"
+        android:textColor="#333"
+        android:layout_marginTop="12dp"/>
+
+</LinearLayout>
